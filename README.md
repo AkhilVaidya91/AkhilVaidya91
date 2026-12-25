@@ -21,14 +21,6 @@ I build LLM systems: inference servers, constrained decoders, retrieval pipeline
 - **Working on:** multi-GPU LLM serving with vLLM and Ray at NC State
 - **Published in:** Elsevier *Knowledge-Based Systems*, IEEE and Springer (accepted)
 
-<div align="center">
-
-| 260 ms | 2.1x | 96.5% | 98.75% |
-|:---:|:---:|:---:|:---:|
-| p95 TTFT serving 300+ users | lower latency in structured decoding | F1 on thematic classification | Top-1 vehicle re-identification |
-
-</div>
-
 ---
 
 ## Featured Projects
