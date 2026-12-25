@@ -1,88 +1,161 @@
-# Akhil Vaidya
+<div align="center">
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akhilvaidya2004@gmail.com)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Akhil%20Vaidya&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=AI%20%2F%20ML%20Engineer%20%7C%20MS%20Computer%20Science%20%40%20NC%20State&descSize=16&descAlignY=57" width="100%" alt="Akhil Vaidya - AI/ML Engineer, MS Computer Science at NC State" />
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=githubpages&logoColor=white)](https://akhilvaidya91.github.io/Portfolio/)
+[![Resume](https://img.shields.io/badge/Resume-B91C1C?style=for-the-badge&logo=readthedocs&logoColor=white)](https://akhilvaidya91.github.io/Portfolio/resume/AKHIL_VAIDYA_RESUME.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akhil-vaidya-90487a257/)
-[![GitHub followers](https://img.shields.io/github/followers/AkhilVaidya91?label=Follow&style=social)](https://github.com/AkhilVaidya91)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:avaidya3@ncsu.edu)
+
+**Open to Summer 2027 internships in ML, AI and Software Engineering**
+
+</div>
 
 ---
 
-Final-year Computer Engineering student. I build ML systems across the full stack - from transformer architectures and multimodal retrieval to MLOps pipelines and LLM-powered analytics. My work has been published in **Elsevier's Knowledge-Based Systems**, **IEEE Xplore**, and **Springer**, with research internships at **IIT Patna** and **SPJIMR**.
+## About
 
----
+I build LLM systems: inference servers, constrained decoders, retrieval pipelines and agent workflows.
 
-## Tech Stack
+- **Studying:** MS in Computer Science, NC State University (2026 - 2028)
+- **Working on:** multi-GPU LLM serving with vLLM and Ray at NC State
+- **Published in:** Elsevier *Knowledge-Based Systems*, IEEE and Springer (accepted)
 
-```yaml
-Languages   : Python, C++, SQL, HTML/CSS
-ML / AI     : PyTorch, TensorFlow, Scikit-learn, Transformers, LangChain, LlamaIndex, vLLM
-Web & DevOps: FastAPI, Django, React, Docker, Kubernetes, GitHub Actions
-Cloud       : AWS, Azure, SageMaker, Databricks
-Analytics   : PySpark, MLflow, DVC, Optuna, Tableau
-```
+<div align="center">
 
----
+| 260 ms | 2.1x | 96.5% | 98.75% |
+|:---:|:---:|:---:|:---:|
+| p95 TTFT serving 300+ users | lower latency in structured decoding | F1 on thematic classification | Top-1 vehicle re-identification |
 
-## Experience
-
-**Research Intern - Data Analytics** | [SPJIMR](https://www.sciencedirect.com/science/article/abs/pii/S0950705125019641) | Oct 2024 - Present
-
-- Designed **[QualiVec](https://github.com/AkhilVaidya91/QualiVec)**, a qualitative content analysis framework using transformer embeddings and cosine similarity; achieved **96.5% F1-score** in thematic classification across 100+ corporate annual reports; co-authored paper in **Knowledge-Based Systems** (Elsevier, Q1).
-- Built LLM-powered pipelines using SMOL-Agents and Apify MCP to aggregate and analyze data across **500+ organizations** and **1,250+ documents** for UN SDG alignment research.
-
-**Research Intern - Computer Vision** | [IIT Patna](https://drive.google.com/drive/folders/1VFEmXlPviXGsQgixweTQMiBx7eTJkorD?usp=sharing) | Jan 2025 - Jun 2025
-
-- Built a Swin Transformer-based Siamese network for vehicle re-identification, outperforming CNN baselines by **15%** with **98.75% Top-1 accuracy**; integrated YOLOv12 (mAP@50 = 0.851) for robust detection under occlusion; benchmarked 8 architectures in ablation studies.
-- Applied GradCAM and t-SNE for model interpretability; results published in **Springer TIPCE 2025**.
-
-**Software Developer Intern** | Six Ladders (Ed-Tech) | Jun 2024 - Aug 2024
-
-- Built a FastAPI microservice using LLaVA, Universal Sentence Encoder, and HDBSCAN for handwritten exam answer segmentation, achieving **86% question-grouping accuracy**.
-- Implemented a multi-agent LLM workflow using Llama 3.1 70B for personalized learning roadmap generation based on dynamic user profiling.
+</div>
 
 ---
 
 ## Featured Projects
 
-**[MedRAG: Radiology Report Validation](https://akhilvaidya91.github.io/MedRAG/)** | [[GitHub](https://github.com/AkhilVaidya91/MedRAG)] | *FastAPI, Docker, vLLM, Supabase, pgvector, Grafana*
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Multimodal RAG system that validates radiology reports by retrieving similar cases from **30,000+ MIMIC-CXR samples** using MedSigLIP-448 for image-text embeddings.
-- Deployed MedGemma 1.5 4B on a vLLM inference server (A100 GPU); containerized with Docker on Hugging Face Spaces via GitHub Actions; monitored with Prometheus + Grafana.
-- Built an ETL pipeline to preprocess medical images, generate normalized vector embeddings, and populate a dual-modality Supabase/pgvector database.
+### [SchemaForge](https://github.com/AkhilVaidya91/schemaforge)
+**Structured-output LLM inference engine**
 
-**[Vision Transformer from Scratch - GTSRB](https://github.com/AkhilVaidya91/ViT-From-Scratch)** | *PyTorch, OpenCV, Gradio*
+- Custom generation loop with DeltaNet / attention cache management
+- JSON Schema constrained decoder over a 248k-token vocabulary
+- Schema compliance **62.5% to 100%** on JSONSchemaBench
+- **1.21x** Hugging Face throughput (fp32), **2.1x** lower latency
 
-- Trained a 17.8M parameter ViT from scratch in PyTorch, achieving **96.58% test accuracy** on the 43-class GTSRB traffic sign dataset.
-- Training optimized with AdamW, cosine annealing, linear warmup, and label smoothing; preprocessing pipeline includes CLAHE contrast enhancement and data augmentation.
-- Gradio deployment features Grad-CAM, attention heatmaps, PCA-projected latent spaces, and per-head attention diversity analysis.
+`PyTorch` `Hugging Face` `FastAPI`
 
-**[Forest Audio Classification - MLOps Pipeline](https://github.com/AkhilVaidya91/Forest-Audio)** | *LightGBM, MLflow, DVC, Optuna*
+</td>
+<td width="50%" valign="top">
 
-- Distributed edge-cloud framework for real-time illegal logging detection using Raspberry Pi nodes with MEMS microphones; **86% edge accuracy** with sub-20 ms latency.
-- Hierarchical inference: lightweight LightGBM on edge devices, transformer-based classifiers for cloud re-evaluation; Optuna-driven hyperparameter optimization.
-- MLOps pipeline with MLflow and DVC covering experiment tracking, model versioning, and continuous learning across 70 configurations and 14 architectures.
+### [MedRAG](https://github.com/AkhilVaidya91/MedRAG)
+**Multimodal RAG for radiology report QA** | [Live demo](https://akhilvaidya91.github.io/MedRAG/)
 
-**[Traffic Sign Recognition - Hybrid Model](https://doi.org/10.1109/SSITCON62437.2024.10795884)** | *YOLOv8, VGG16, Random Forest*
+- Retrieval over **30,000+** MIMIC-CXR samples using MedSigLIP-448
+- MedGemma 1.5 4B on vLLM (A100), Gemma 4 on AWS Bedrock
+- Docker, CI/CD, Prometheus and Grafana monitoring
 
-- Two-stage hybrid model published in **IEEE Xplore**; achieved **99.34% mAP50** and **F1-score of 98.61%** on the GTSRB dataset.
+`FastAPI` `pgvector` `vLLM` `AWS Bedrock`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [QualiVec](https://github.com/AkhilVaidya91/QualiVec)
+**Open-source qualitative content analysis** | [Paper](https://doi.org/10.1016/j.knosys.2025.114926)
+
+- FAISS-based RAG framework that labels documents by theme
+- **96.5% F1** against human-coded benchmarks, Cohen's kappa **0.84**
+- Cut manual review time by **20x+**
+
+`Transformers` `FAISS` `Python`
+
+</td>
+<td width="50%" valign="top">
+
+### [ForestAudio](https://github.com/AkhilVaidya91/ForestAudio)
+**Edge-cloud detection of illegal logging**
+
+- Raspberry Pi nodes with MEMS microphones
+- **86%** edge accuracy at under **20 ms** latency
+- LightGBM on device, transformer re-check in the cloud
+
+`LightGBM` `MLflow` `DVC` `Optuna`
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More projects</b></summary>
+<br>
+
+| Project | Stack | Summary |
+|---|---|---|
+| [Sparsity in Vision Transformers](https://github.com/AkhilVaidya91/Sparsity-in-ViT) | PyTorch, TensorRT | Structured pruning of a traffic sign ViT on an NVIDIA T4 |
+| [ViT from Scratch](https://github.com/AkhilVaidya91/ViT-From-Scratch) | PyTorch, OpenCV, Gradio | 17.8M parameter ViT, 96.58% test accuracy on GTSRB |
+| Traffic Sign Recognition | YOLOv8, VGG16, Random Forest | 99.34% mAP50 two-stage hybrid model |
+| Functional Map Generator | TensorFlow Hub, scikit-learn | Semi-supervised urban zone classification |
+| Fashion Recommender | TensorFlow, NLTK, Streamlit | Outfit generation with image embeddings and Gemini |
+| Seller Rating and Forecasting | Flask, Statsmodels | R2 > 0.97 rating prediction, ARIMA forecasts with < 5% error |
+| Plant Disease Classifier | TensorFlow | CBAM attention raised VGG16 accuracy from 95% to 99% |
+
+</details>
 
 ---
 
-## Other Projects
+## Experience
 
-| Project | Tech Stack | Description |
-|---|---|---|
-| Functional Map Generator | TensorFlow Hub, scikit-learn | Automated urban region classification (industrial / commercial / residential) using semi-supervised learning |
-| Fashion Recommendation System | TensorFlow, NLTK, Streamlit | AI-powered outfit generator using image embeddings and the Gemini API |
-| Seller Rating & Forecasting | Flask, scikit-learn, Statsmodels | R2 > 0.97 seller rating prediction; ARIMA-based demand forecasting with < 5% error |
-| Plant Disease Classifier (CBAM-VGG16) | TensorFlow | Integrated Convolutional Block Attention Module, boosting accuracy from 95% to 99% |
+**AI Intern** - NC State Libraries, Esports Lab `Oct 2026 - Present`
+- Deployed Gemma 4 12B QAT on single and multi-GPU clusters for 300+ active users
+- Built multi-GPU inference with vLLM, Ray and pipeline parallelism, reaching 260 ms p95 TTFT
+
+**Software Developer, Agentic Analytics** - S. P. Jain Institute of Management and Research `Oct 2024 - Jun 2026`
+- Built LangGraph + Apify MCP pipelines covering 500+ organizations and 1,250+ documents
+- Developed QualiVec and validated it on 100+ corporate annual reports
+
+**Student Researcher, Computer Vision** - IIT Patna `Jan 2025 - Jun 2025`
+- Swin Transformer Siamese network for vehicle re-identification, 10.6% above CNN baselines
+- Added YOLOv12 detection (mAP@50 = 0.851) and benchmarked 8 architectures
+
+**Software Developer Intern** - Six Ladders `Jun 2024 - Aug 2024`
+- FastAPI service for handwritten exam segmentation (86% question-grouping accuracy)
+- Multi-agent Llama 3.1 70B workflow for personalized learning roadmaps
 
 ---
 
 ## Publications
 
-- **Decision Support Content Analysis** - *Knowledge-Based Systems*, Elsevier [[DOI](https://doi.org/10.1016/j.knosys.2025.114926)]
-- **Vehicle Fingerprinting via Swin Transformer** - *TIPCE 2025*, Springer (Accepted)
-- **Automated Urban Zone Classification** - *IEEE* [[DOI](https://doi.org/10.1109/ICERECT65215.2025.11379759)]
-- **Traffic Sign Recognition System** - *IEEE Xplore* [[DOI](https://doi.org/10.1109/SSITCON62437.2024.10795884)]
+| Paper | Venue | Link |
+|---|---|---|
+| Decision Support Content Analysis (QualiVec) | *Knowledge-Based Systems*, Elsevier, 2025 | [DOI](https://doi.org/10.1016/j.knosys.2025.114926) |
+| Automated Urban Zone Classification | IEEE ICERECT 2025 | [DOI](https://doi.org/10.1109/ICERECT65215.2025.11379759) |
+| Traffic Sign Recognition System | IEEE SSITCON 2024 | [DOI](https://doi.org/10.1109/SSITCON62437.2024.10795884) |
+| Vehicle Fingerprinting via Swin Transformer | Springer TIPCE 2025 | Accepted |
 
-*[akhilvaidya2004@gmail.com](mailto:akhilvaidya2004@gmail.com)*
+---
+
+## Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,cpp,js,pytorch,tensorflow,sklearn,fastapi,react,nodejs,docker,kubernetes,aws,azure,postgres,mysql,mongodb,githubactions,git,prometheus,grafana&perline=10" alt="Tech stack icons" />
+
+</div>
+
+| Area | Tools |
+|---|---|
+| **LLMs and Agents** | vLLM, Ray, LangGraph, LangChain, MCP, RAG, Transformers |
+| **ML and Optimization** | PyTorch, ONNX, TensorFlow, scikit-learn, MLflow, pruning, quantization |
+| **Data** | SQL, MongoDB, PySpark, pgvector, FAISS |
+| **Cloud and Ops** | AWS (Bedrock, SageMaker), Azure, Docker, Kubernetes, CI/CD |
+| **Monitoring and BI** | Prometheus, Grafana, Power BI, Tableau |
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="" />
+
+</div>
